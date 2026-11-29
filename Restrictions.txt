@@ -4,3 +4,4 @@ SharedStudent,10293,13476,16935
 SharedClassroom,17552,17551
 StartAfter,10:00,11841
 EndBefore,9:00,13476,10293
+~StartAfter,19:00,17612
